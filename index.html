@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShivBijlani.com · Shiv Bijlani, Owner · consumer-technology software studio</title>
+<meta name="description" content="ShivBijlani.com is the consumer-technology software studio of Shiv Bijlani, Owner. Published consumer products: Africa Airmail, Fruit Fighters, FU Number, fubudget. Contact hello@shivbijlani.com.">
+<meta name="theme-color" content="#0a0c0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0c0f'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%237cf3c4' text-anchor='middle'%3ESB%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0a0c0f;--panel:#11151a;--panel2:#161b22;--line:#232a33;--line2:#2f3843;
+  --text:#e9edf1;--muted:#9aa5b1;--dim:#6b7683;
+  --accent:#7cf3c4;--accent-ink:#04140d;--human:#ffc66d;--human-ink:#2a1a00;
+  --mono:ui-monospace,"Cascadia Code","SF Mono",Menlo,Consolas,monospace;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% -10%,rgba(124,243,196,.10),transparent 55%);z-index:-1}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{color:#b6ffe0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;background:var(--accent);color:var(--accent-ink);padding:8px 12px;border-radius:8px;z-index:20}
+.skip:focus{top:12px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:rgba(10,12,15,.78);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font:700 15px/1 var(--mono);color:var(--text);text-decoration:none;letter-spacing:.02em}
+.brand b{color:var(--accent)}
+nav.main a{color:var(--muted);text-decoration:none;font:500 14px var(--sans);margin-left:22px}
+nav.main a:hover{color:var(--text)}
+.mono{font-family:var(--mono)}
+.eyebrow{font:500 12.5px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(124,243,196,.14);margin-right:10px;vertical-align:1px}
+@media (prefers-reduced-motion:no-preference){.dot{animation:pulse 2.4s ease-in-out infinite}}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(124,243,196,0)}}
+
+/* hero */
+.hero{padding:88px 0 40px}
+.hero h1{font:700 clamp(34px,6vw,68px)/1.06 var(--sans);letter-spacing:-.025em;margin:18px 0 22px;max-width:17ch}
+.hero h1 .glyph{color:var(--accent)}
+.grind{display:inline-block;cursor:pointer;white-space:nowrap;position:relative}
+.grind span{display:inline-block;transition:transform .55s cubic-bezier(.16,1,.3,1),color .4s}
+.grind span:nth-child(1){transform:translate(0,.06em) rotate(-9deg)}
+.grind span:nth-child(2){transform:translate(.02em,-.1em) rotate(7deg)}
+.grind span:nth-child(3){transform:translate(-.01em,.12em) rotate(-4deg)}
+.grind span:nth-child(4){transform:translate(.03em,-.05em) rotate(11deg)}
+.grind span:nth-child(5){transform:translate(0,.09em) rotate(-6deg)}
+.grind.aligned span{transform:none;color:var(--accent)}
+.grind::after{content:"handled";position:absolute;left:50%;top:100%;transform:translate(-50%,4px);font:600 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);background:var(--accent);padding:4px 7px;border-radius:5px;opacity:0;transition:opacity .3s .25s;pointer-events:none}
+.grind.aligned::after{opacity:1}
+.lede{font-size:clamp(17px,2.1vw,21px);color:var(--muted);max-width:52ch;margin:0 0 30px}
+.lede strong{color:var(--text);font-weight:600}
+.idcard{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;border:1px solid var(--line2);background:rgba(17,21,26,.85);border-radius:var(--r);padding:14px 18px;font:500 14px/1.5 var(--mono);color:var(--muted);max-width:max-content}
+.idcard b{color:var(--text);font-weight:600}
+.idcard .sep{color:var(--dim)}
+.shipped{margin-top:12px;font:500 13.5px/1.6 var(--mono);color:var(--dim)}
+.shipped a{color:var(--muted)}
+
+/* router */
+.router{margin:46px 0 0}
+.router p{margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.chips a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);border:1px solid var(--line2);background:var(--panel);padding:10px 14px 10px 10px;border-radius:999px;font-weight:500;transition:border-color .2s,background .2s,transform .2s}
+.chips a:hover{border-color:var(--accent);background:var(--panel2);transform:translateY(-1px)}
+.chips kbd{font:600 12px/1 var(--mono);color:var(--accent);border:1px solid var(--line2);border-radius:6px;padding:5px 7px;background:var(--bg)}
+.hint{color:var(--dim);font:13px var(--mono);margin-top:12px}
+
+/* console */
+.console{margin:64px 0 0;border:1px solid var(--line2);border-radius:18px;background:linear-gradient(180deg,#0f1318,#0c0f13);overflow:hidden;box-shadow:0 30px 80px -40px rgba(0,0,0,.8)}
+.console .bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);font:500 12.5px var(--mono);color:var(--dim)}
+.console .bar i{width:10px;height:10px;border-radius:50%;background:var(--line2);display:inline-block}
+.console .bar span{margin-left:8px}
+.console .body{display:grid;grid-template-columns:240px 1fr;min-height:330px}
+@media (max-width:760px){.console .body{grid-template-columns:1fr}}
+.picker{border-right:1px solid var(--line);padding:16px}
+@media (max-width:760px){.picker{border-right:0;border-bottom:1px solid var(--line)}}
+.picker p{margin:0 0 10px}
+.picker button{display:block;width:100%;text-align:left;background:none;border:1px solid transparent;color:var(--muted);font:500 14px var(--mono);padding:9px 10px;border-radius:9px;cursor:pointer;margin-bottom:4px}
+.picker button:hover{color:var(--text);background:var(--panel2)}
+.picker button[aria-pressed="true"]{color:var(--text);border-color:var(--line2);background:var(--panel2)}
+.picker button[aria-pressed="true"]::before{content:"> ";color:var(--accent)}
+.run{padding:20px 22px;background-image:radial-gradient(rgba(124,243,196,.10) 1px,transparent 1px);background-size:18px 18px}
+.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;list-style:none;padding:0;margin:0 0 18px}
+@media (max-width:520px){.stages{grid-template-columns:repeat(2,1fr)}}
+.stages li{border:1px solid var(--line2);border-radius:11px;padding:10px 12px;background:var(--panel);transition:border-color .3s,background .3s,box-shadow .3s}
+.stages .k{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.stages .v{font:500 13.5px/1.45 var(--sans);color:var(--muted);margin-top:4px}
+.stages li.on{border-color:rgba(124,243,196,.55);box-shadow:0 0 0 3px rgba(124,243,196,.08)}
+.stages li.on .k{color:var(--accent)}
+.stages li.on .v{color:var(--text)}
+.stages li.wait{border-color:var(--human);box-shadow:0 0 0 3px rgba(255,198,109,.12)}
+.stages li.wait .k{color:var(--human)}
+.log{font:13.5px/1.75 var(--mono);color:var(--muted);min-height:120px;margin:0;padding:0;list-style:none}
+.log li::before{content:"$ ";color:var(--dim)}
+.log li.ok{color:var(--text)}
+.log li.ok::before{content:"✓ ";color:var(--accent)}
+.log li.you{color:var(--human)}
+.log li.you::before{content:"? ";color:var(--human)}
+.approve{margin-top:12px;display:inline-flex;align-items:center;gap:10px;background:var(--human);color:var(--human-ink);border:0;font:700 14px var(--mono);padding:10px 16px;border-radius:10px;cursor:pointer}
+.approve[hidden]{display:none}
+.replay{background:none;border:1px solid var(--line2);color:var(--muted);font:500 13px var(--mono);padding:8px 12px;border-radius:9px;cursor:pointer;margin-top:12px}
+.replay:hover{color:var(--text);border-color:var(--accent)}
+
+/* sections */
+section.route{padding:96px 0 8px;scroll-margin-top:60px}
+.sh{display:flex;align-items:baseline;gap:16px;margin-bottom:8px}
+.sh .n{font:600 13px var(--mono);color:var(--accent)}
+.route h2{font:700 clamp(26px,3.4vw,38px)/1.15 var(--sans);letter-spacing:-.02em;margin:0}
+.route .intro{color:var(--muted);max-width:60ch;margin:10px 0 30px;font-size:17.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{border:1px solid var(--line2);background:rgba(17,21,26,.9);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px;transition:border-color .25s,transform .25s}
+.card:hover{border-color:#3d4855}
+.card h3{margin:0;font:650 19px/1.3 var(--sans)}
+.card p{margin:0;color:var(--muted)}
+.tag{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.links{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:6px 16px;font:500 14px var(--mono)}
+.links a{text-decoration:none}
+.links a:hover{text-decoration:underline}
+.note{font:13px/1.5 var(--mono);color:var(--human)}
+
+/* product tiles */
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.product{position:relative;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;text-decoration:none;color:var(--text);border:1px solid var(--line2);border-radius:20px;padding:26px;background:radial-gradient(120% 140% at 100% 0%,rgba(124,243,196,.09),transparent 55%),linear-gradient(180deg,#13181e,#0f1318);overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.product.alt{background:radial-gradient(120% 140% at 100% 0%,rgba(255,198,109,.10),transparent 55%),linear-gradient(180deg,#13181e,#0f1318)}
+.product:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 24px 50px -28px rgba(0,0,0,.85);color:var(--text)}
+.product.alt:hover{border-color:var(--human)}
+.mark{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font:800 22px/1 var(--mono);letter-spacing:-.04em;background:var(--accent);color:var(--accent-ink)}
+.product.alt .mark{background:var(--human);color:var(--human-ink)}
+.product .name{font:750 24px/1.15 var(--sans);letter-spacing:-.015em}
+.product .tl{color:var(--muted);margin-top:4px}
+.product .dom{margin-top:12px;font:600 13px var(--mono);color:var(--accent)}
+.product.alt .dom{color:var(--human)}
+.product .dom::after{content:"↗";display:inline-block;margin-left:6px;transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.product:hover .dom::after{transform:translate(3px,-3px)}
+.below{margin-top:14px;font:500 14px var(--mono);color:var(--dim)}
+
+/* company */
+dl.facts{display:grid;grid-template-columns:200px 1fr;gap:0;border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;background:rgba(17,21,26,.9);margin:0}
+dl.facts dt,dl.facts dd{margin:0;padding:14px 18px;border-bottom:1px solid var(--line)}
+dl.facts dt{font:600 12.5px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+dl.facts dd{color:var(--text)}
+dl.facts > :nth-last-child(-n+2){border-bottom:0}
+@media (max-width:600px){dl.facts{grid-template-columns:1fr}dl.facts dt{border-bottom:0;padding-bottom:0}}
+
+footer{margin-top:110px;border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);font:14px/1.7 var(--mono)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:var(--muted)}
+
+/* reveal: only with JS and motion allowed */
+@media (prefers-reduced-motion:no-preference){
+  .js .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+  .js .reveal.in{opacity:1;transform:none}
+}
+
+/* referral walkthrough */
+dialog.ref{border:1px solid var(--line2);border-radius:18px;background:#0f1318;color:var(--text);padding:0;max-width:520px;width:calc(100% - 32px);box-shadow:0 40px 120px -30px rgba(0,0,0,.9)}
+dialog.ref::backdrop{background:rgba(5,7,9,.72);backdrop-filter:blur(3px)}
+.ref .in{padding:26px 26px 22px}
+.ref h2{margin:6px 0 8px;font:700 22px/1.25 var(--sans)}
+.ref p{color:var(--muted);margin:0 0 14px}
+.ref ol{margin:0 0 16px;padding-left:22px;color:var(--muted)}
+.ref ol li{margin-bottom:10px}
+.ref ol b{color:var(--text)}
+.codebox{display:flex;align-items:center;gap:10px;margin:8px 0 2px}
+.code{font:800 22px/1 var(--mono);letter-spacing:.18em;color:var(--accent);border:1px dashed var(--accent);border-radius:10px;padding:10px 14px;background:rgba(124,243,196,.06)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:650 14.5px var(--sans);padding:11px 16px;border-radius:11px;border:1px solid var(--line2);background:var(--panel2);color:var(--text);cursor:pointer;text-decoration:none}
+.btn:hover{border-color:var(--accent);color:var(--text)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.primary:hover{background:#a6ffdb;color:var(--accent-ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.ref .x{position:absolute;right:14px;top:12px;background:none;border:0;color:var(--dim);font:20px var(--mono);cursor:pointer}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="ShivBijlani.com home">Shiv<b>Bijlani</b>.com</a>
+    <nav class="main" aria-label="Main">
+      <a href="#parents">Work</a>
+      <a href="blog.html">Blog</a>
+      <a href="#company">Company</a>
+      <a href="mailto:hello@shivbijlani.com">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <section class="hero" aria-labelledby="h">
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>ShivBijlani.com · consumer-technology software studio</p>
+    <h1 id="h"><span class="sr">I build systems so people don't have to do the grind by hand.</span><span aria-hidden="true"><span data-decode>I build systems so people don't have to do the </span><span class="grind" title="Click it">
+<span>g</span><span>r</span><span>i</span><span>n</span><span>d</span></span><span data-decode> by hand.</span></span></h1>
+    <p class="lede"><strong>Software factories, family tools, games that teach.</strong> Automation anyone can drive, not just engineers.</p>
+    <div class="idcard" aria-label="Company">
+      <b>ShivBijlani.com</b><span class="sep">·</span><span><b>Shiv Bijlani</b>, Owner</span><span class="sep">·</span><span>consumer-technology software studio</span><span class="sep">·</span><a href="mailto:hello@shivbijlani.com">hello@shivbijlani.com</a>
+    </div>
+    <p class="shipped">Published: <a href="https://shivbijlani.itch.io/africa-airmail">Africa Airmail</a> · <a href="https://shivbijlani.itch.io/fruit-fighters">Fruit Fighters</a> · <a href="https://funumber.com">FU Number</a> · <a href="https://fubudget.com">fubudget</a></p>
+
+    <nav class="router" aria-labelledby="route-q">
+      <p class="eyebrow" id="route-q">What brings you here?</p>
+      <ul class="chips">
+        <li><a href="#parents"><kbd>1</kbd>I'm a parent or educator</a></li>
+        <li><a href="#money"><kbd>2</kbd>Money and financial wellness</a></li>
+        <li><a href="#careers"><kbd>3</kbd>My career and resume</a></li>
+        <li><a href="#teams"><kbd>4</kbd>My team is building with AI</a></li>
+        <li><a href="#company"><kbd>5</kbd>I'm verifying the company</a></li>
+      </ul>
+      <p class="hint" aria-hidden="true">Press 1 to 5 to jump. Press 0 for the top.</p>
+    </nav>
+  </section>
+
+  <section class="console reveal" aria-labelledby="demo-h">
+    <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>system demo · pick a grind</span></div>
+    <h2 id="demo-h" class="sr">System demo: pick a grind and watch it run</h2>
+    <div class="body">
+      <div class="picker" role="group" aria-label="Pick a grind">
+        <p class="eyebrow">Pick a grind</p>
+        <button type="button" data-g="school" aria-pressed="true">school portal</button>
+        <button type="button" data-g="inbox" aria-pressed="false">family inbox</button>
+        <button type="button" data-g="money" aria-pressed="false">money</button>
+        <button type="button" data-g="resume" aria-pressed="false">resume</button>
+        <button type="button" data-g="rollout" aria-pressed="false">rollout</button>
+      </div>
+      <div class="run">
+        <ol class="stages" id="stages">
+          <li class="on"><div class="k">collect</div><div class="v">Sign in on the portal's own page. Read every class.</div></li>
+          <li class="on"><div class="k">check</div><div class="v">Each item: missing, submission confirmed, attempt recorded, or status not shown.</div></li>
+          <li class="on"><div class="k">approve</div><div class="v">A parent reads each kid's draft.</div></li>
+          <li class="on"><div class="k">send</div><div class="v">The weekly report goes only to the people the parent chose.</div></li>
+        </ol>
+        <ul class="log" id="log" aria-live="polite">
+          <li class="ok">Weekly report, one per kid, facts copied from the portal.</li>
+          <li class="ok">Nothing sends without approval.</li>
+        </ul>
+        <button type="button" class="approve" id="approve" hidden>Approve</button>
+        <button type="button" class="replay" id="replay" hidden>Run again</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="route" id="parents" aria-labelledby="parents-h">
+    <div class="sh reveal"><span class="n">01</span><p class="eyebrow">Parents &amp; educators</p></div>
+    <h2 id="parents-h" class="reveal">Apps and tools for parents and educators</h2>
+    <p class="intro reveal">Games that teach, and systems that take the weekly family admin off your plate.</p>
+    <div class="grid">
+      <article class="card reveal">
+        <span class="tag">Game · itch.io</span>
+        <h3>Africa Airmail</h3>
+        <p>A geography and handwriting game.</p>
+        <div class="links"><a href="https://shivbijlani.itch.io/africa-airmail">Play it ↗</a><a href="blog.html#africa-airmail">The story</a></div>
+      </article>
+      <article class="card reveal">
+        <span class="tag">Game · itch.io</span>
+        <h3>Fruit Fighters: The Fruit Basket</h3>
+        <p>A published game you can play today.</p>
+        <div class="links"><a href="https://shivbijlani.itch.io/fruit-fighters">Play it ↗</a><a href="blog.html#fruit-fighters">The story</a></div>
+      </article>
+      <article class="card reveal">
+        <span class="tag">System · Muse skill</span>
+        <h3>Family systems</h3>
+        <p>A weekly school report for each kid, straight from the portal. Email that files itself and surfaces what needs a human. Nothing sends without your approval.</p>
+        <div class="links"><a href="school-reports.html" data-skill>Use the school report skill</a><a href="blog.html#family-systems">The story</a></div>
+      </article>
+      <article class="card reveal">
+        <span class="tag">Mentoring · kids and teens</span>
+        <h3>Game-design mentoring</h3>
+        <p>Idea, prototype, playtest, ship. Kids and teens finish with a real game other people can play.</p>
+        <div class="links"><a href="mailto:hello@shivbijlani.com?subject=Game-design%20mentoring">Ask about mentoring</a><a href="blog.html#mentoring">The story</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="route" id="money" aria-labelledby="money-h">
+    <div class="sh reveal"><span class="n">02</span><p class="eyebrow">Financial wellness</p></div>
+    <h2 id="money-h" class="reveal">Apps and tools for financial wellness</h2>
+    <p class="intro reveal">Personal-finance planning around one honest number.</p>
+    <div class="products">
+      <a class="product reveal" href="https://funumber.com" aria-label="FU Number: Your walk-away number, calculated. funumber.com">
+        <span class="mark" aria-hidden="true">FU#</span>
+        <span>
+          <span class="name">FU Number</span>
+          <span class="tl" style="display:block">Your walk-away number, calculated.</span>
+          <span class="dom" style="display:block">funumber.com</span>
+        </span>
+      </a>
+      <a class="product alt reveal" href="https://fubudget.com" aria-label="fubudget: personal-finance planning around one honest number. fubudget.com">
+        <span class="mark" aria-hidden="true">fu$</span>
+        <span>
+          <span class="name">fubudget</span>
+          <span class="tl" style="display:block">Planning around one honest number.</span>
+          <span class="dom" style="display:block">fubudget.com</span>
+        </span>
+      </a>
+    </div>
+    <p class="below reveal">Stories: <a href="blog.html#fu-number">FU Number</a> · <a href="blog.html#fubudget">fubudget</a></p>
+  </section>
+
+  <section class="route" id="careers" aria-labelledby="careers-h">
+    <div class="sh reveal"><span class="n">03</span><p class="eyebrow">Careers</p></div>
+    <h2 id="careers-h" class="reveal">A resume built from your performance reviews</h2>
+    <p class="intro reveal">Evidence first, nothing invented. Every line on the page traces back to something a reviewer actually wrote about you.</p>
+    <div class="grid">
+      <article class="card reveal">
+        <span class="tag">Muse skill · free</span>
+        <h3>Run it with your own assistant</h3>
+        <p>Paste one page into Muse. It collects your reviews with your consent, quotes the evidence, drafts your stories, and stops for your approval before anything leaves your hands.</p>
+        <div class="links"><a href="resume-skill.html" data-skill>Use the resume skill</a><a href="blog.html#resume-from-reviews">The story</a></div>
+      </article>
+      <article class="card reveal">
+        <span class="tag">Work with me</span>
+        <h3>Want help with it?</h3>
+        <p>Tell me where you are in your search and what you need.</p>
+        <p class="note">Please do not attach your reviews yet. We will agree on a private way to share them first.</p>
+        <div class="links"><a href="mailto:hello@shivbijlani.com?subject=Resume%20from%20reviews&amp;body=Please%20do%20not%20attach%20performance%20reviews%20yet.">Send an inquiry</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="route" id="teams" aria-labelledby="teams-h">
+    <div class="sh reveal"><span class="n">04</span><p class="eyebrow">Teams building with AI</p></div>
+    <h2 id="teams-h" class="reveal">AI software factories</h2>
+    <p class="intro reveal">Agent workflows, evals and rollout gates, so the work keeps moving while humans steer, approve and unblock from anywhere.</p>
+    <div class="grid">
+      <article class="card reveal">
+        <span class="tag">Agents</span>
+        <h3>Workflows that do the work</h3>
+        <p>Agents pick up real tasks, run them end to end, and hand back results a person can check.</p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">Quality</span>
+        <h3>Evals and rollout gates</h3>
+        <p>Nothing ships on vibes. Checks run first, and the gate holds until they pass.</p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">People</span>
+        <h3>Humans in the loop, from anywhere</h3>
+        <p>Steer, approve or unblock from your phone. The factory waits for you only when it should.</p>
+        <div class="links"><a href="https://shivbijlani.com/resume">Resume</a><a href="https://shivbijlani.com/recs">Recommendations</a><a href="blog.html#software-factories">The story</a></div>
+      </article>
+    </div>
+    <p class="below reveal"><a href="mailto:hello@shivbijlani.com?subject=AI%20software%20factory">Hire me to build yours</a></p>
+  </section>
+
+  <section class="route" id="company" aria-labelledby="company-h">
+    <div class="sh reveal"><span class="n">05</span><p class="eyebrow">Verifying the company</p></div>
+    <h2 id="company-h" class="reveal">Company facts</h2>
+    <p class="intro reveal">Everything a reviewer needs, in one place.</p>
+    <dl class="facts reveal">
+      <dt>Company</dt><dd>ShivBijlani.com</dd>
+      <dt>Owner</dt><dd>Shiv Bijlani, Owner</dd>
+      <dt>What we do</dt><dd>Consumer-technology software studio</dd>
+      <dt>Published products</dt><dd><a href="https://shivbijlani.itch.io/africa-airmail">Africa Airmail</a> and <a href="https://shivbijlani.itch.io/fruit-fighters">Fruit Fighters: The Fruit Basket</a> on itch.io, <a href="https://funumber.com">FU Number</a> at funumber.com, <a href="https://fubudget.com">fubudget</a> at fubudget.com</dd>
+      <dt>Writing</dt><dd><a href="blog.html">The story behind each product</a></dd>
+      <dt>Contact</dt><dd><a href="mailto:hello@shivbijlani.com">hello@shivbijlani.com</a></dd>
+    </dl>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>ShivBijlani.com · Shiv Bijlani, Owner · consumer-technology software studio · <a href="mailto:hello@shivbijlani.com">hello@shivbijlani.com</a></span>
+    <span><a href="blog.html">Blog</a> · <a href="school-reports.html">School report skill</a> · <a href="resume-skill.html">Resume skill</a></span>
+  </div>
+</footer>
+
+<dialog class="ref" id="ref" aria-labelledby="ref-h">
+  <div class="in">
+    <button type="button" class="x" data-close aria-label="Close">×</button>
+    <div data-step="1">
+      <p class="eyebrow">Before the skill</p>
+      <h2 id="ref-h">This skill runs inside Muse</h2>
+      <p>You paste the page into your Muse chat and it follows the instructions. Already have Muse? Go straight in.</p>
+      <div class="row">
+        <button type="button" class="btn primary" data-continue="existing">I already use Muse, continue</button>
+        <button type="button" class="btn" data-new>I'm new to Muse, walk me through it</button>
+      </div>
+    </div>
+    <div data-step="2" hidden>
+      <p class="eyebrow">New to Muse</p>
+      <h2>Join with my referral code</h2>
+      <ol>
+        <li><b>Join Muse.</b> Create your account in the Muse app or on the web at muse.ai.</li>
+        <li><b>Copy my referral code.</b>
+          <div class="codebox"><span class="code" data-code>KCP03E</span><button type="button" class="btn" data-copy>Copy code</button></div>
+        </li>
+        <li><b>Redeem it within 48 hours of joining.</b> The option only shows for your first 48 hours.<br>App: Settings &gt; Redeem referral code.<br>Web: muse.ai Settings &gt; General &gt; Usage &gt; Redeem invite code.</li>
+        <li><b>Come back to the skill</b> and paste its prompt into Muse.</li>
+      </ol>
+      <div class="row">
+        <button type="button" class="btn primary" data-continue="new">Continue to the skill</button>
+        <button type="button" class="btn" data-back>Back</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+  var REFERRAL_CODE = "KCP03E";
+  var REFERRAL_LINK = ""; // No join link was supplied. Code only; never build a join URL from the code.
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.documentElement.classList.add("js");
+
+  // Headline comes online like a system booting.
+  var glyphs = "01<>/[]{}#$%&*+=?";
+  var parts = document.querySelectorAll("[data-decode]");
+  if(!reduce){
+    parts.forEach(function(el){
+      var final = el.textContent, start = null, dur = 900 + final.length * 12;
+      function frame(t){
+        if(start === null) start = t;
+        var p = Math.min(1,(t - start)/dur), cut = Math.floor(p * final.length), out = "";
+        for(var i=0;i<final.length;i++){
+          var c = final[i];
+          out += (i < cut || c === " ") ? c : glyphs[(Math.random()*glyphs.length)|0];
+        }
+        el.textContent = out;
+        if(p < 1) requestAnimationFrame(frame); else el.textContent = final;
+      }
+      requestAnimationFrame(frame);
+    });
+  }
+
+  // The grind is crooked until the system takes it.
+  var grind = document.querySelector(".grind");
+  if(grind){
+    var toggle = function(){ grind.classList.toggle("aligned"); };
+    grind.addEventListener("click", toggle);
+    grind.addEventListener("mouseenter", function(){ grind.classList.add("aligned"); });
+  }
+
+  // Keyboard routing.
+  var routes = {"1":"#parents","2":"#money","3":"#careers","4":"#teams","5":"#company","0":"#main"};
+  document.addEventListener("keydown", function(e){
+    if(e.metaKey || e.ctrlKey || e.altKey) return;
+    var t = e.target.tagName;
+    if(t === "INPUT" || t === "TEXTAREA" || e.target.isContentEditable) return;
+    if(document.querySelector("dialog[open]")) return;
+    var r = routes[e.key];
+    if(r){ var el = document.querySelector(r); if(el){ e.preventDefault(); el.scrollIntoView({behavior: reduce ? "auto" : "smooth"}); var h = el.querySelector("h2"); if(h){ h.setAttribute("tabindex","-1"); h.focus({preventScroll:true}); } } }
+  });
+
+  // Scroll reveal.
+  var rev = document.querySelectorAll(".reveal");
+  if(!reduce && "IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add("in"); io.unobserve(x.target); } }); },{rootMargin:"0px 0px -8% 0px"});
+    rev.forEach(function(el){ io.observe(el); });
+  } else { rev.forEach(function(el){ el.classList.add("in"); }); }
+
+  // System demo.
+  var G = {
+    school:{s:["Sign in on the portal's own page. Read every class.","Each item: missing, submission confirmed, attempt recorded, or status not shown.","A parent reads each kid's draft.","The weekly report goes only to the people the parent chose."],
+      l:["open portal (parent signs in, no passwords in chat)","read grades and assignments for each kid","copy portal facts word for word","label each item with one of four statuses","draft one report per kid"],ask:"Parent approval needed: send this week's reports?",done:"Reports sent to the chosen recipients."},
+    inbox:{s:["Read new mail as it lands.","File it. Pull out what needs a human.","You see only the decisions.","Replies go out after you say so."],
+      l:["read new messages","file receipts, school notes, newsletters","flag two items that need a person","draft replies for the flagged items"],ask:"Your call: send these drafted replies?",done:"Replies sent. Everything else filed."},
+    money:{s:["Gather the numbers you choose to share.","Work out one honest number.","You check the inputs and the result.","Your plan, kept with you."],
+      l:["collect the inputs you chose","compute the number","show every input next to the result"],ask:"Do these inputs look right to you?",done:"Plan saved. Nothing shared."},
+    resume:{s:["Every performance review, with your consent.","Quote the evidence. Flag anything unsupported.","You approve the exact PDF.","Nothing applies or sends without you."],
+      l:["inventory every review you pointed to","extract exact quotes as evidence","check old resume claims against the evidence","draft stories, then bullets from approved text","run every validation on the PDF"],ask:"Approve this exact PDF?",done:"Approved PDF recorded. Applying stays your decision."},
+    rollout:{s:["Agents pick up the work.","Evals and rollout gates run first.","A human steers, approves or unblocks.","Ship it."],
+      l:["agent picks up the task","agent opens a change with tests","evals pass","rollout gate holds for a person"],ask:"Approve this rollout?",done:"Shipped. Gate recorded who approved."}
+  };
+  var stagesEl = document.getElementById("stages"), logEl = document.getElementById("log"), ap = document.getElementById("approve"), rp = document.getElementById("replay");
+  var cur = "school", timers = [];
+  function clear(){ timers.forEach(clearTimeout); timers = []; }
+  function later(fn, ms){ timers.push(setTimeout(fn, reduce ? 0 : ms)); }
+  function li(cls, text){ var x = document.createElement("li"); if(cls) x.className = cls; x.textContent = text; logEl.appendChild(x); }
+  function run(key){
+    clear(); cur = key; var g = G[key];
+    var st = stagesEl.children;
+    for(var i=0;i<4;i++){ st[i].className = ""; st[i].querySelector(".v").textContent = g.s[i]; }
+    logEl.innerHTML = ""; ap.hidden = true; rp.hidden = true;
+    st[0].className = "on";
+    var t = 0;
+    g.l.forEach(function(line, i){ t += 520; later(function(){ li("", line); if(i === Math.floor(g.l.length/2)) st[1].className = "on"; }, t); });
+    t += 600;
+    later(function(){ st[1].className = "on"; st[2].className = "wait"; li("you", g.ask); ap.hidden = false; }, t);
+  }
+  ap.addEventListener("click", function(){
+    var st = stagesEl.children, g = G[cur];
+    ap.hidden = true; st[2].className = "on"; li("ok", "approved by you");
+    later(function(){ st[3].className = "on"; li("ok", g.done); rp.hidden = false; }, 600);
+  });
+  rp.addEventListener("click", function(){ run(cur); });
+  document.querySelectorAll(".picker button").forEach(function(b){
+    b.addEventListener("click", function(){
+      document.querySelectorAll(".picker button").forEach(function(o){ o.setAttribute("aria-pressed", String(o === b)); });
+      run(b.getAttribute("data-g"));
+    });
+  });
+  if("IntersectionObserver" in window){
+    var started = false, co = new IntersectionObserver(function(es){ if(es[0].isIntersecting && !started){ started = true; run("school"); co.disconnect(); } },{threshold:.35});
+    co.observe(document.querySelector(".console"));
+  } else { run("school"); }
+
+  // Referral walkthrough on skill links. A walkthrough, never a lock: the link still works without JS.
+  var dlg = document.getElementById("ref"), KEY = "muse-referral-choice", target = null;
+  function store(v){ try{ localStorage.setItem(KEY, v); }catch(e){} }
+  function stored(){ try{ return localStorage.getItem(KEY); }catch(e){ return null; } }
+  function step(n){ dlg.querySelectorAll("[data-step]").forEach(function(s){ s.hidden = s.getAttribute("data-step") !== String(n); }); }
+  dlg.querySelector("[data-code]").textContent = REFERRAL_CODE;
+  document.querySelectorAll("a[data-skill]").forEach(function(a){
+    a.addEventListener("click", function(e){
+      if(stored() || !dlg.showModal || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault(); target = a.getAttribute("href"); step(1); dlg.showModal();
+    });
+  });
+  dlg.addEventListener("click", function(e){
+    var b = e.target.closest("button"); if(!b){ if(e.target === dlg) dlg.close(); return; }
+    if(b.hasAttribute("data-close")) dlg.close();
+    else if(b.hasAttribute("data-new")) step(2);
+    else if(b.hasAttribute("data-back")) step(1);
+    else if(b.hasAttribute("data-copy")){
+      var done = function(){ b.textContent = "Copied"; setTimeout(function(){ b.textContent = "Copy code"; }, 1800); };
+      if(navigator.clipboard) navigator.clipboard.writeText(REFERRAL_CODE).then(done, function(){ b.textContent = "Select and copy: " + REFERRAL_CODE; });
+      else b.textContent = "Select and copy: " + REFERRAL_CODE;
+    }
+    else if(b.hasAttribute("data-continue")){ store(b.getAttribute("data-continue")); dlg.close(); if(target) location.href = target; }
+  });
+})();
+</script>
+</body>
+</html>

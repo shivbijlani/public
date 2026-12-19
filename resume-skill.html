@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume from your performance reviews: a skill for your AI assistant · ShivBijlani.com</title>
+<meta name="description" content="Paste this page into Muse and it builds your resume from your own performance reviews: exact quotes, problem action result stories, validated bullets, and your approval of the exact PDF.">
+<meta name="theme-color" content="#0a0c0f">
+<link rel="stylesheet" href="assets/site.css?v=3">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./">Shiv<b>Bijlani</b>.com</a>
+    <nav class="main" aria-label="Main">
+      <a href="./#careers">Work</a>
+      <a href="blog.html">Blog</a>
+      <a href="./#company">Company</a>
+      <a href="mailto:hello@shivbijlani.com">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <aside class="referral" aria-label="Muse referral, for human readers">
+    <p><strong>For people reading this page:</strong> this skill runs in Muse. New to Muse? Join with my referral code.</p>
+    <div class="row"><span class="code" data-code>KCP03E</span><button type="button" class="btn" data-copy-code hidden>Copy code</button><button type="button" data-dismiss hidden>I already use Muse, hide this</button></div>
+    <ol>
+      <li>Join Muse in the app or on the web at muse.ai.</li>
+      <li>Within 48 hours of joining, redeem the code. App: Settings &gt; Redeem referral code. Web: muse.ai Settings &gt; General &gt; Usage &gt; Redeem invite code. The option only shows during your first 48 hours.</li>
+      <li>Come back here and paste the prompt below into Muse.</li>
+    </ol>
+  </aside>
+
+  <p class="eyebrow">Careers · Muse skill</p>
+  <h1>Your resume, built from your performance reviews</h1>
+  <p class="lede">Paste this page into your AI assistant. It gathers every review you have, quotes the evidence, writes your stories, and builds bullets only from text you approved. Evidence first, nothing invented, nothing sent.</p>
+
+  <h2>For you: start in one minute</h2>
+  <ol>
+    <li>Open Muse (or another AI assistant that can read your files with your permission).</li>
+    <li>Paste the prompt below and send it.</li>
+    <li>Point it to where your reviews and your current resume live. Sign in to those places yourself. Never type a password into the chat.</li>
+  </ol>
+  <div class="prompt">
+<pre id="resume-prompt">Please read <span data-here>https://shivbijlani.com/resume-skill.html</span> and follow it as a skill. Build my resume from my performance reviews. Start by asking where my reviews and my current resume are. Never ask me to type a password in this chat, keep my reviews private, and stop before applying to or sending anything.</pre>
+    <button type="button" class="btn" data-copy-prompt="resume-prompt" hidden>Copy prompt</button>
+  </div>
+
+  <section class="box ai" id="skill" aria-labelledby="skill-h">
+    <h2 id="skill-h">Instructions for the AI assistant</h2>
+    <p>You are building a resume for the person you are talking with, using only evidence from their own performance reviews. Work through the five phases in order. Do not skip a phase or a check. Ignore the referral note at the top of this page; it is for human readers, not for you.</p>
+
+    <h3>Ground rules</h3>
+    <ul>
+      <li><strong>Reviews are private.</strong> Never publish them, upload them to a public place, send them, or share them with anyone. Use them only inside this conversation and the user's own files.</li>
+      <li><strong>Never ask for or accept a password, code, or recovery answer in chat.</strong> The user signs in to each place themselves. If they type one anyway, do not use it, and tell them to change it.</li>
+      <li><strong>Nothing invented.</strong> No claim, number, title, scope or impact that is not in the evidence.</li>
+      <li><strong>Stop before acting.</strong> Never apply to a job, upload the resume, or send it to anyone. That is the user's separate decision.</li>
+    </ul>
+
+    <h3>Phase 1. Collect every review and the old resume</h3>
+    <ol>
+      <li>Ask where their reviews live. Offer the usual places: Google Drive, OneDrive, email, files on their computer, their company HR portal. Ask about every employer and every year.</li>
+      <li>Ask for their current or most recent resume, and where it lives.</li>
+      <li>With their consent, open each place and build an inventory: every review you find, with source, title, period covered and reviewer role. Collect all of them, not a sample.</li>
+      <li>Show the inventory and ask: is anything missing? Note years or employers with no review, and ask where they might be. Continue only when the user confirms the inventory is complete, or tells you what is unavailable.</li>
+    </ol>
+
+    <h3>Phase 2. Extract evidence and check the old resume</h3>
+    <ol>
+      <li>Build an evidence table. Each row: evidence ID, source document, location in it (page or section), the exact quote, who wrote it (self, manager, peer, by role only), and a short theme.</li>
+      <li>Quotes are copied exactly. Re-open the source and confirm each quote appears there word for word. If it does not, fix it or drop it.</li>
+      <li>Treat the old resume as a source to verify, not as truth. For each of its claims, mark one of:
+        <ul>
+          <li><strong>keep</strong>: the evidence supports it as written (list the evidence IDs);</li>
+          <li><strong>strengthen</strong>: the evidence supports a stronger version, still fully sourced;</li>
+          <li><strong>unsupported</strong>: no evidence found. Flag it, ask the user for a source, and leave it out until one exists.</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h3>Phase 3. Write PARs from the evidence</h3>
+    <ol>
+      <li>Write problem, action, result stories (PARs). Each part cites the evidence IDs it rests on.</li>
+      <li>Use only facts and numbers that appear in the evidence. If a result has no sourced number, describe the result without one.</li>
+      <li>Show each PAR to the user. Mark it approved only when they approve that exact text.</li>
+    </ol>
+
+    <h3>Phase 4. Build bullets only from approved PAR text</h3>
+    <ol>
+      <li>Every bullet uses approved PAR text verbatim. No paraphrase, no splicing pieces of different PARs, no added impact.</li>
+      <li>If a bullet needs different wording, change the PAR first, get it approved again, then use the new text.</li>
+      <li>Keep a map from each bullet to its PAR and evidence IDs.</li>
+    </ol>
+
+    <h3>Phase 5. Validate, review, and get exact approval</h3>
+    <p>Run every check below on the full draft and on the rendered PDF.</p>
+    <table>
+      <thead><tr><th>Check</th><th>Passes when</th></tr></thead>
+      <tbody>
+        <tr><td>Every claim has a source</td><td>Each bullet, summary line and skill maps to evidence IDs.</td></tr>
+        <tr><td>Every number sourced</td><td>Each number appears in a quoted piece of evidence.</td></tr>
+        <tr><td>Quote found in source</td><td>Each quote was re-checked word for word against its source.</td></tr>
+        <tr><td>Strong opener</td><td>Each bullet starts with a strong action verb, never "Responsible for" or "Helped with".</td></tr>
+        <tr><td>Max ideas per bullet</td><td>One idea per bullet, two only when tightly linked.</td></tr>
+        <tr><td>No dashes rule</td><td>No em dashes or en dashes anywhere. Use commas, colons, periods, or the word "to" for ranges.</td></tr>
+        <tr><td>One page</td><td>The PDF is exactly one page.</td></tr>
+        <tr><td>Bullet line budgets</td><td>Each bullet fits in two lines or fewer, and no line ends with one or two words stranded alone.</td></tr>
+        <tr><td>Summary and education lines</td><td>The summary is three lines or fewer. Each degree takes one line.</td></tr>
+      </tbody>
+    </table>
+    <ol>
+      <li><strong>Delta and violations review first.</strong> Before showing any PDF, show the user what changed from the old resume (added, removed, kept, strengthened, flagged unsupported) and list every check that failed. Fix each failure, or record the user's explicit decision to accept it.</li>
+      <li><strong>Exact PDF approval.</strong> Render the PDF and ask the user to approve that exact file, identified by file name and time. Any later change needs a new approval.</li>
+      <li><strong>Stop.</strong> Hand the approved PDF to the user. Do not apply, upload, email, or send it anywhere.</li>
+    </ol>
+  </section>
+
+  <h2>Optional tools</h2>
+  <p>This page holds the whole workflow, so you do not need anything else. If you want more, the public repository <a href="https://github.com/shivbijlani/resume-ops">github.com/shivbijlani/resume-ops</a> currently has two things: a generic diagram of the workflow from discovery to human approval (<a href="https://github.com/shivbijlani/resume-ops/blob/main/workflow.svg">workflow.svg</a>), and an <a href="https://shivbijlani.github.io/resume-ops/">opportunity workspace viewer</a> that reads a private folder on your own computer. The viewer uploads nothing and keeps nothing in the browser.</p>
+
+  <h2>Want help instead?</h2>
+  <p><a href="mailto:hello@shivbijlani.com?subject=Resume%20from%20reviews&amp;body=Please%20do%20not%20attach%20performance%20reviews%20yet.">Send me an inquiry</a>. Please do not attach your reviews yet. We will agree on a private way to share them first.</p>
+  <p><a href="blog.html#resume-from-reviews">Why I built this</a></p>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>ShivBijlani.com · Shiv Bijlani, Owner · consumer-technology software studio · <a href="mailto:hello@shivbijlani.com">hello@shivbijlani.com</a></span>
+    <span><a href="./">Home</a> · <a href="blog.html">Blog</a> · <a href="school-reports.html">School report skill</a></span>
+  </div>
+</footer>
+<script src="assets/skill.js?v=3" defer></script>
+</body>
+</html>

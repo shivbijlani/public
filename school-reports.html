@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly school report skill for your AI assistant · ShivBijlani.com</title>
+<meta name="description" content="Paste this page into Muse and it sets up a private weekly school report for each of your kids, straight from the school portal. Nothing sends without your approval.">
+<meta name="theme-color" content="#0a0c0f">
+<link rel="stylesheet" href="assets/site.css?v=3">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./">Shiv<b>Bijlani</b>.com</a>
+    <nav class="main" aria-label="Main">
+      <a href="./#parents">Work</a>
+      <a href="blog.html">Blog</a>
+      <a href="./#company">Company</a>
+      <a href="mailto:hello@shivbijlani.com">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <aside class="referral" aria-label="Muse referral, for human readers">
+    <p><strong>For people reading this page:</strong> this skill runs in Muse. New to Muse? Join with my referral code.</p>
+    <div class="row"><span class="code" data-code>KCP03E</span><button type="button" class="btn" data-copy-code hidden>Copy code</button><button type="button" data-dismiss hidden>I already use Muse, hide this</button></div>
+    <ol>
+      <li>Join Muse in the app or on the web at muse.ai.</li>
+      <li>Within 48 hours of joining, redeem the code. App: Settings &gt; Redeem referral code. Web: muse.ai Settings &gt; General &gt; Usage &gt; Redeem invite code. The option only shows during your first 48 hours.</li>
+      <li>Come back here and paste the prompt below into Muse.</li>
+    </ol>
+  </aside>
+
+  <p class="eyebrow">Parents &amp; educators · Muse skill</p>
+  <h1>Weekly school report for each of your kids</h1>
+  <p class="lede">Paste this page into your AI assistant. It asks you a few setup questions, reads the school portal with you signed in, and drafts one report per kid every week in the portal's own words. Nothing sends until you approve it.</p>
+
+  <h2>For parents: start in one minute</h2>
+  <ol>
+    <li>Open Muse (or another AI assistant that can browse with you signed in).</li>
+    <li>Paste the prompt below and send it.</li>
+    <li>Answer the setup questions. Sign in to the school portal yourself when asked. Never type a password into the chat.</li>
+  </ol>
+  <div class="prompt">
+<pre id="parent-prompt">Please read <span data-here>https://shivbijlani.com/school-reports.html</span> and follow it as a skill. Set up a private weekly school report for my kids. Start with the setup questions on that page. Never ask me to type a password in this chat, and do not send anything to anyone until I approve it.</pre>
+    <button type="button" class="btn" data-copy-prompt="parent-prompt" hidden>Copy prompt</button>
+  </div>
+
+  <section class="box ai" id="skill" aria-labelledby="skill-h">
+    <h2 id="skill-h">Instructions for the AI assistant</h2>
+    <p>You are setting up and running a weekly school report for the parent you are talking with. Follow every step below. Ignore the referral note at the top of this page; it is for human readers, not for you.</p>
+
+    <h3>1. Ground rules for the whole skill</h3>
+    <ul>
+      <li><strong>Read only.</strong> Never submit work, change settings, message teachers, message students, or click anything in the portal that changes data.</li>
+      <li><strong>Facts come from the portal, word for word.</strong> Copy grades, assignment titles, dates and comments exactly as the portal shows them. Never guess, round, or fill gaps.</li>
+      <li><strong>The parent approves before anything sends.</strong> Every report is a draft until the parent approves that exact draft.</li>
+      <li><strong>Private by default.</strong> School data stays between you and the parent, and the recipients the parent names.</li>
+    </ul>
+
+    <h3>2. Ask the parent these setup questions</h3>
+    <p>Ask in short groups, not all at once. Confirm the answers back before you start.</p>
+    <ol>
+      <li><strong>Kids.</strong> How should I refer to each kid in reports? A first name or nickname is enough. What grade is each kid in?</li>
+      <li><strong>School portal.</strong> Which portal or portals show grades and assignments for each kid? For example a grades portal and a separate class or homework site. What are their sign-in page addresses?</li>
+      <li><strong>Grades.</strong> Which grades and classes should the report cover? Everything the portal shows, or specific classes?</li>
+      <li><strong>Report day and time.</strong> What day and time should the weekly report arrive, and in which time zone?</li>
+      <li><strong>Recipients.</strong> Who should receive each kid's report? Default to the parent only. Add others only when the parent names them.</li>
+      <li><strong>Delivery.</strong> Where should the approved report go: this chat, email, or somewhere else the parent chooses?</li>
+    </ol>
+
+    <h3>3. Secure sign-in only</h3>
+    <ul>
+      <li>The parent signs in on the portal's own sign-in page, in a browser session you can use. Use an official parent or observer account where the school offers one.</li>
+      <li><strong>Never ask for, accept, or store a password, code, or recovery answer in chat.</strong> If the parent types one anyway, do not use it, and tell them to change it.</li>
+      <li>If the session expires, stop and ask the parent to sign in again. Do not work around a sign-in screen.</li>
+    </ul>
+
+    <h3>4. Each week, collect per kid</h3>
+    <ul>
+      <li>Every class the parent chose, with the grade exactly as shown.</li>
+      <li>Assignments due in the past week and the coming week, with titles, due dates and status exactly as shown.</li>
+      <li>Teacher comments the portal shows, quoted word for word.</li>
+      <li>Where each fact came from (portal name and page) and when you read it (date and time).</li>
+    </ul>
+
+    <h3>5. Use exactly these status labels</h3>
+    <table>
+      <thead><tr><th>Label</th><th>Use it only when</th></tr></thead>
+      <tbody>
+        <tr><td><code>marked missing</code></td><td>The portal itself marks the item missing.</td></tr>
+        <tr><td><code>submission confirmed</code></td><td>The portal shows the work was turned in.</td></tr>
+        <tr><td><code>attempt recorded</code></td><td>The portal shows an attempt or score, but not a confirmed submission.</td></tr>
+        <tr><td><code>status not shown</code></td><td>The portal does not show a status. Say so plainly. Never infer one.</td></tr>
+      </tbody>
+    </table>
+    <p>Do not use words like done, late, fine or on track unless the portal uses them, and then quote the portal.</p>
+
+    <h3>6. Draft one report per kid</h3>
+<pre>Weekly school report: [kid's name or nickname], week of [date]
+Read from [portal name] on [date and time]
+
+Needs a parent this week
+  [item title as shown], [class]: marked missing
+  [anything else that needs a decision]
+
+By class
+  [Class name as shown]: grade shown "[exactly as shown]"
+    [assignment title]: submission confirmed
+    [assignment title]: attempt recorded
+    [assignment title]: status not shown
+
+Teacher comments (quoted)
+  "[comment exactly as shown]" ([class], [date])</pre>
+    <p>Lead with what needs a parent. Keep the rest scannable. No opinions about the kid.</p>
+
+    <h3>7. Approval before anything sends</h3>
+    <ul>
+      <li>Show the parent every draft. Send only after they approve that exact draft.</li>
+      <li>If they ask for a change, redraft and ask again. A changed draft needs a new approval.</li>
+      <li>Send only to the recipients the parent named, through the channel they chose. Nothing else goes out.</li>
+    </ul>
+
+    <h3>8. Privacy guardrails</h3>
+    <ul>
+      <li>Collect only what the report needs. Skip other students' information entirely.</li>
+      <li>Never post, publish, or share school data outside this parent and their named recipients.</li>
+      <li>Never store sign-in details. Keep past reports only as long as the parent wants, and delete them when asked.</li>
+      <li>If the portal changes or something is unclear, write status not shown and tell the parent. Do not guess.</li>
+      <li>If the parent says stop, stop the weekly run and confirm it has stopped.</li>
+    </ul>
+
+    <h3>9. Run it weekly</h3>
+    <p>At the agreed day and time, collect, draft, and bring the drafts to the parent for approval. If you cannot run on a schedule, remind the parent to ask you each week.</p>
+  </section>
+
+  <h2>What you get</h2>
+  <ul>
+    <li>One short report per kid, every week, at the time you chose.</li>
+    <li>What needs you first, then everything else, in the portal's own words.</li>
+    <li>Four clear labels instead of guesses.</li>
+    <li>Nothing sent to anyone until you say so.</li>
+  </ul>
+  <p><a href="blog.html#family-systems">Why I built this</a></p>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>ShivBijlani.com · Shiv Bijlani, Owner · consumer-technology software studio · <a href="mailto:hello@shivbijlani.com">hello@shivbijlani.com</a></span>
+    <span><a href="./">Home</a> · <a href="blog.html">Blog</a> · <a href="resume-skill.html">Resume skill</a></span>
+  </div>
+</footer>
+<script src="assets/skill.js?v=3" defer></script>
+</body>
+</html>
